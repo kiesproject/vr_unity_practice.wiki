@@ -1,7 +1,13 @@
-# # Welcome to the vr_unity_practice wiki!
+# Welcome to the vr_unity_practice wiki!
 unityの理解を深めるため、課題を出したり学習用のリポジトリです。  
-
+このリポジトリの使い方・Wikiでは課題の内容を書いておきます。  
+  
 ---
+
+## 使い方
+このリポジトリはgitの階層構造をフォルダのようにして使っています(多分良くない)  
+課題を追加する場合は、階層構造に注意してbranchを切ってください。**よって絶対にmasterから切らないこと。**  
+
 
 
 ## 課題
